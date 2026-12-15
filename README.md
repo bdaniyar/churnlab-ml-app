@@ -1,6 +1,6 @@
 # ChurnLab — Telecom Customer Churn Predictor
 
-**Project 28 · Binary classification · Streamlit**
+[**Open the live app**](https://churnlab-ml.streamlit.app/) · Project 28 · Binary classification · Streamlit
 
 Will a telecom customer stay or leave? ChurnLab uses nine months of activity to predict the customer's churn label at the end of month 12. The two possible outcomes are **Stayed (0)** and **Churned (1)**.
 
@@ -94,8 +94,10 @@ The export script prints metrics and checks the 570 test labels against a SHA-25
 
 ## Streamlit Community Cloud
 
-1. Sign in at [share.streamlit.io](https://share.streamlit.io/) with GitHub and choose **Create app** and **Yup, I have an app**.
-2. Set the repository to `bdaniyar/churnlab-ml-app`, branch to `main` and entrypoint to `app.py`.
+The [public deployment](https://churnlab-ml.streamlit.app/) follows the `main` branch. To create a fresh deployment, follow these steps.
+
+1. Sign in at [share.streamlit.io](https://share.streamlit.io/) with GitHub and choose **Create app** and **Deploy from repo**.
+2. Select **Paste GitHub URL** and enter `https://github.com/bdaniyar/churnlab-ml-app/blob/main/app.py`. This points to the main branch and the app entrypoint.
 3. In **Advanced settings**, select **Python 3.12**, save and choose **Deploy**. No secrets are needed.
 4. Confirm the app is public. Open the generated link in a signed-out browser and on a phone. Run both examples before submitting the link. Open the app 15–30 minutes before the live demo in case it needs to wake up.
 

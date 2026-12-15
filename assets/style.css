@@ -1,7 +1,7 @@
 /* Streamlit owns the controls. Scope layout changes to the named panels. */
 .stMainBlockContainer {
   max-width: 1250px;
-  padding: 0 2.4rem 1rem;
+  padding: 0 2.4rem 5rem;
 }
 .stAppHeader { background: transparent; height: 0; }
 .brandbar, .wordmark, .model-state, .average div, .scores {
@@ -9,7 +9,8 @@
   align-items: center;
 }
 .brandbar {
-  justify-content: space-between;
+  /* Leave the right edge free for Community Cloud's Fork and GitHub controls. */
+  gap: 30px;
   height: 76px;
   border-bottom: 1px solid #dde4ec;
 }
@@ -138,7 +139,7 @@
   .stMainBlockContainer { padding-inline: 14px; }
   .brandbar { height: 60px; }
   .wordmark { font-size: 21px; }
-  .model-state span { display: none; }
+  .model-state { display: none; }
   .st-key-details, .st-key-model_info, .st-key-prediction { padding: 16px; border-radius: 14px; }
   .st-key-presets :is(.stElementContainer, .stButton, button) { min-width: 100%; }
   .st-key-workspace .st-key-presets { gap: 6px; }

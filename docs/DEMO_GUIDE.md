@@ -4,7 +4,7 @@ Show the app in a live browser. Everyone speaks. Read the quoted lines and use t
 
 ## 0:00–0:30 · Speaker 1 · Problem and dataset
 
-Open the public app and point to the title.
+Open [ChurnLab](https://churnlab-ml.streamlit.app/) and point to the title.
 
 > What if a telecom company could spot customers who might leave? It could offer support early. We call leaving “churn.” Our app predicts whether a customer will stay or leave. We used the Iranian Churn Dataset from UCI. After removing 300 exact duplicates, we had 2,850 records.
 
