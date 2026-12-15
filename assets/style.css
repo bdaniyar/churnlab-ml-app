@@ -1,0 +1,160 @@
+/* Streamlit owns the controls. Scope layout changes to the named panels. */
+.stMainBlockContainer {
+  max-width: 1250px;
+  padding: 0 2.4rem 1rem;
+}
+.stAppHeader { background: transparent; height: 0; }
+.brandbar, .wordmark, .model-state, .average div, .scores {
+  display: flex;
+  align-items: center;
+}
+.brandbar {
+  justify-content: space-between;
+  height: 76px;
+  border-bottom: 1px solid #dde4ec;
+}
+.wordmark {
+  gap: 10px;
+  font-size: 24px;
+  letter-spacing: -.8px;
+  font-weight: 750;
+}
+.model-state { font-size: 14px; gap: 10px; color: #446074; }
+.model-state i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #109781;
+  box-shadow: 0 0 0 4px #d9f2eb;
+}
+.model-state span { margin-left: 6px; padding-left: 16px; border-left: 1px solid #d2dce5; }
+.stMain h1 {
+  padding: 8px 0 0;
+  letter-spacing: -1.1px;
+  font-size: clamp(27px, 3vw, 36px);
+  line-height: 1.13;
+}
+.stMainBlockContainer > .stVerticalBlock > .stElementContainer > .stMarkdown p {
+  color: #50657a;
+  margin-top: 2px;
+}
+.st-key-workspace { margin-top: 6px; }
+.st-key-details, .st-key-model_info, .st-key-prediction {
+  border-radius: 18px;
+  box-shadow: 0 3px 10px #192c4410;
+  background: white;
+  padding: 22px 24px;
+}
+.st-key-details { gap: 20px; }
+.st-key-details h4, .st-key-model_info h4 {
+  font-size: 18px;
+  font-weight: 650;
+  letter-spacing: -.25px;
+  padding: 0 0 10px;
+}
+.st-key-workspace h4 [role="img"] {
+  color: #087e76;
+  margin-right: 4px;
+  font-size: 20px;
+}
+.st-key-presets { gap: 10px; }
+.st-key-presets .stElementContainer:last-child { margin-left: auto; }
+.st-key-presets button { padding: 7px 12px; border-radius: 9px; }
+.st-key-presets button p, .st-key-prediction button p { font-weight: 600; }
+.st-key-presets .stElementContainer:first-child button {
+  background: #f0faf7; color: #056b5f; border-color: #b6e1d8;
+}
+.st-key-presets .stElementContainer:nth-child(2) button {
+  background: #fff6f1; color: #ac4b23; border-color: #f5d0bd;
+}
+.st-key-presets button:hover { filter: brightness(.95); }
+.st-key-profile, .st-key-subscription, .st-key-activity {
+  border-top: 1px solid #e8edf2;
+  padding-top: 18px;
+}
+.st-key-subscription, .st-key-activity, .st-key-profile .stVerticalBlock { gap: 11px; }
+.st-key-details [data-testid="stWidgetLabel"] p, .average {
+  font-size: 14px;
+  font-weight: 500;
+  color: #425569;
+}
+.st-key-details [data-baseweb="input"], .st-key-details [data-baseweb="select"] > div {
+  background-color: #fbfcfe;
+}
+.average div {
+  margin-top: 7px;
+  background: #eff8f7;
+  color: #056961;
+  font-size: 16px;
+  height: 40px;
+  padding: 0 12px;
+  justify-content: space-between;
+  border-radius: 8px;
+}
+.average span { font-size: 12px; font-weight: 600; }
+.st-key-prediction {
+  background: linear-gradient(148deg, #16384a, #0b2134 80%);
+  text-align: center;
+  gap: 20px;
+  padding: 24px;
+}
+.eyebrow { text-transform: uppercase; font-size: 12px; font-weight: 650; color: #b4d4dd; letter-spacing: 2px; }
+.neighbors { width: 100%; max-width: 334px; margin: 4px auto 10px; display: block; }
+.verdict { font-size: 23px; font-weight: 700; letter-spacing: -.5px; color: #fff; line-height: 1.25; }
+.stay .verdict { color: #6ae6ce; }
+.churn .verdict { color: #ffb581; }
+.detail { font-size: 15px; color: #c1d4e1; line-height: 1.4; margin: 8px auto 0; max-width: 280px; }
+.st-key-prediction button {
+  background: #55e2c7;
+  border: none;
+  border-radius: 10px;
+  color: #0d3037;
+  min-height: 46px;
+}
+.st-key-prediction button:hover, .st-key-prediction button:focus { background: #79efda; color: #0d3037; }
+.st-key-prediction button p { font-size: 17px; }
+.st-key-prediction button:disabled { opacity: .55; }
+.st-key-model_info { padding: 20px 22px; }
+.scores { justify-content: space-between; gap: 8px; color: #53687a; font-size: 14px; }
+.scores b { display: block; font-size: 22px; line-height: 1.4; color: #172d40; }
+.st-key-model_info details { border: 0; border-top: 1px solid #e8edf2; border-radius: 0; }
+.st-key-model_info details summary { color: #096f67; padding: 13px 0 0; min-height: 0; }
+.st-key-model_info details summary p { font-weight: 600; }
+.st-key-model_info details > div { padding: 12px 0 0; }
+.st-key-model_info details p { font-size: 15px; }
+.stMain [data-testid="stCaptionContainer"] { text-align: center; color: #566c80; }
+
+@media (max-width: 1100px) {
+  .stMainBlockContainer { padding-inline: 1.25rem; }
+  .st-key-details, .st-key-model_info, .st-key-prediction { padding: 18px; }
+  .st-key-workspace .stHorizontalBlock { gap: 12px; }
+}
+@media (max-width: 960px) {
+  .st-key-workspace > [data-testid="stLayoutWrapper"] > .stHorizontalBlock > .stColumn {
+    flex: 1 1 100%; min-width: 100%;
+  }
+}
+@media (max-width: 720px) {
+  .stMainBlockContainer { padding-inline: 14px; }
+  .brandbar { height: 60px; }
+  .wordmark { font-size: 21px; }
+  .model-state span { display: none; }
+  .st-key-details, .st-key-model_info, .st-key-prediction { padding: 16px; border-radius: 14px; }
+  .st-key-presets :is(.stElementContainer, .stButton, button) { min-width: 100%; }
+  .st-key-workspace .st-key-presets { gap: 6px; }
+  .st-key-presets button { min-height: 36px; }
+  .st-key-profile > [data-testid="stLayoutWrapper"] > .stHorizontalBlock > .stColumn {
+    flex: 1 1 100%; min-width: 100%;
+  }
+  .st-key-details [data-baseweb="input"] input { font-size: 16px; }
+  .st-key-profile .stHorizontalBlock, .st-key-subscription .stHorizontalBlock { gap: 14px 10px; }
+  .st-key-profile .stHorizontalBlock .stHorizontalBlock > .stColumn,
+  .st-key-subscription .stColumn { flex: 1 1 45%; min-width: 45%; }
+  .st-key-activity .stColumn { flex: 1 1 100%; min-width: 100%; }
+  .scores { font-size: 13px; }
+  .scores b { font-size: 20px; }
+}
+
+@media (max-width: 355px) {
+  .st-key-subscription .stColumn { min-width: 100%; }
+}

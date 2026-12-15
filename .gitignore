@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local source materials and personal rehearsal notes
+.local/
+local/
+docs/*.private.md
+__MACOSX/
+.DS_Store

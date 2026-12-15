@@ -1,0 +1,7 @@
+# Exported with CPython 3.12.13. Select Python 3.12 on Streamlit Community Cloud.
+streamlit==1.68.0
+scikit-learn==1.9.0
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.18.0
+joblib==1.5.3
